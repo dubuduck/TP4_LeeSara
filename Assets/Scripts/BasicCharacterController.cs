@@ -108,6 +108,10 @@ public class BasicCharacterController : MonoBehaviour
             verticalVelocity.y = Mathf.Sqrt(jumpHeight * -2f * gravity);
             animator.SetTrigger("Jump");
         }
+        if (Keyboard.current.eKey.wasPressedThisFrame)
+        {
+          animator.SetTrigger("Chicken Dance");
+        }
 
         verticalVelocity.y += gravity * Time.deltaTime;
 
